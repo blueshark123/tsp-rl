@@ -1,0 +1,12 @@
+{
+  "algo": "ppo",
+  "obs": "full",
+  "reward": "person",
+  "ped_weight": 1.0,
+  "lateness_weight": 0.0,
+  "demand": "medium",
+  "bus_freq": 12,
+  "randomize": true,
+  "steps": 150000,
+  "seed": 4
+}

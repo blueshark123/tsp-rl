@@ -1,0 +1,12 @@
+<edges>
+  <!-- main street (E-W): 2 lanes per direction, 50 km/h; carries the bus route -->
+  <edge id="W2C" from="W" to="C" numLanes="2" speed="13.89"/>
+  <edge id="C2E" from="C" to="E" numLanes="2" speed="13.89"/>
+  <edge id="E2C" from="E" to="C" numLanes="2" speed="13.89"/>
+  <edge id="C2W" from="C" to="W" numLanes="2" speed="13.89"/>
+  <!-- cross street (N-S): 1 lane per direction, 40 km/h -->
+  <edge id="N2C" from="N" to="C" numLanes="1" speed="11.11"/>
+  <edge id="C2S" from="C" to="S" numLanes="1" speed="11.11"/>
+  <edge id="S2C" from="S" to="C" numLanes="1" speed="11.11"/>
+  <edge id="C2N" from="C" to="N" numLanes="1" speed="11.11"/>
+</edges>

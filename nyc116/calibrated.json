@@ -1,0 +1,16 @@
+{
+  "street_scale": 1.6,
+  "blockers_per_hour": {
+    "EB": 10.85,
+    "WB": 1.93
+  },
+  "validation": {
+    "sim_eb_mph": 3.826,
+    "sim_eb_sd": 0.297,
+    "sim_wb_mph": 4.457,
+    "sim_wb_sd": 0.164,
+    "observed_eb_mph": 3.87,
+    "observed_wb_mph": 4.47,
+    "seeds": 8
+  }
+}

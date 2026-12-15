@@ -1,0 +1,6 @@
+<additional>
+    <!-- Far-side stops: buses stop just AFTER the intersection, so the signal agent sees
+         buses approaching without dwell time mixed into their approach delay. -->
+    <busStop id="bs_E" lane="C2E_1" startPos="30" endPos="50" lines="main"/>
+    <busStop id="bs_W" lane="C2W_1" startPos="30" endPos="50" lines="main"/>
+</additional>

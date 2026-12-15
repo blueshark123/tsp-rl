@@ -1,0 +1,10 @@
+{
+  "name": "after_norider_s3",
+  "design": "after",
+  "algo": "dqn",
+  "obs": "no_riders",
+  "reward": "person",
+  "ped_weight": 1.0,
+  "steps": 150000,
+  "seed": 3
+}

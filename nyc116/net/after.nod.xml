@@ -1,0 +1,27 @@
+<nodes>
+<node id="Mad" x="0" y="0" type="traffic_light"/>
+<node id="Mad_N" x="0" y="150" type="priority"/>
+<node id="Mad_S" x="0" y="-150" type="priority"/>
+<node id="Park" x="125" y="0" type="traffic_light"/>
+<node id="Park_N" x="125" y="150" type="priority"/>
+<node id="Park_S" x="125" y="-150" type="priority"/>
+<node id="Lex" x="250" y="0" type="traffic_light"/>
+<node id="Lex_N" x="250" y="150" type="priority"/>
+<node id="Lex_S" x="250" y="-150" type="priority"/>
+<node id="3rd" x="440" y="0" type="traffic_light"/>
+<node id="3rd_N" x="440" y="150" type="priority"/>
+<node id="3rd_S" x="440" y="-150" type="priority"/>
+<node id="2nd" x="640" y="0" type="traffic_light"/>
+<node id="2nd_N" x="640" y="150" type="priority"/>
+<node id="2nd_S" x="640" y="-150" type="priority"/>
+<node id="1st" x="840" y="0" type="traffic_light"/>
+<node id="1st_N" x="840" y="150" type="priority"/>
+<node id="1st_S" x="840" y="-150" type="priority"/>
+<node id="W0" x="-150" y="0" type="priority"/>
+<node id="E0" x="990" y="0" type="priority"/>
+<node id="Mad_EBq" x="-40" y="0" type="priority"/>
+<node id="3rd_EBq" x="400" y="0" type="priority"/>
+<node id="1st_EBq" x="800" y="0" type="priority"/>
+<node id="Lex_WBq" x="290" y="0" type="priority"/>
+<node id="2nd_WBq" x="680" y="0" type="priority"/>
+</nodes>

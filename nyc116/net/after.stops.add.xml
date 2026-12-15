@@ -1,0 +1,11 @@
+<additional>
+<busStop id="M116_EB_Park" lane="EB_Mad_Park_1" startPos="35.0" endPos="55.0"/>
+<busStop id="M116_EB_Lex" lane="EB_Park_Lex_1" startPos="35.0" endPos="55.0"/>
+<busStop id="M116_EB_3rd" lane="EB_Lex_3rd_EBq_1" startPos="119.5" endPos="139.5"/>
+<busStop id="M116_EB_2nd" lane="EB_3rd_2nd_1" startPos="100.4" endPos="120.4"/>
+<busStop id="M116_WB_2nd" lane="WB_1st_2nd_WBq_1" startPos="129.5" endPos="149.5"/>
+<busStop id="M116_WB_Lex" lane="WB_3rd_Lex_WBq_1" startPos="119.5" endPos="139.5"/>
+<busStop id="M116_WB_Park" lane="WB_Lex_Park_1" startPos="35.0" endPos="55.0"/>
+<busStop id="M116_WB_Mad" lane="WB_Park_Mad_1" startPos="35.0" endPos="55.0"/>
+<busStop id="LEX_SB_116" lane="SB_Lex_N_1" startPos="105.9" endPos="127.9"/>
+</additional>

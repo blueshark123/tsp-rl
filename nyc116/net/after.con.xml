@@ -1,0 +1,4 @@
+<connections>
+<delete from="EB_Mad_Park" to="NB_Park_N"/>
+<delete from="WB_Lex_Park" to="SB_Park_S"/>
+</connections>

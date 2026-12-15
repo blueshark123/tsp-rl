@@ -1,0 +1,10 @@
+{
+  "name": "after_full",
+  "design": "after",
+  "algo": "dqn",
+  "obs": "full",
+  "reward": "person",
+  "ped_weight": 1.0,
+  "steps": 150000,
+  "seed": 0
+}
