@@ -1,0 +1,5 @@
+Scenario,Episodes,M116 EB (mph),M116 WB (mph),Bus rider delay (h),Car delay (h),Ped. delay at Lex (h),Wait crossing 116th (s),Wait crossing Lex (s),Total person delay (h)
+"Before, fixed-time",8,3.72 ± 0.40,4.47 ± 0.25,30.8 ± 5.2,119.1 ± 8.9,4.0 ± 0.2,8.9 ± 1.0,17.7 ± 0.7,153.8 ± 13.7
+"Bus lane, fixed-time",8,4.61 ± 0.13,5.27 ± 0.05,20.0 ± 1.8,143.3 ± 2.7,3.9 ± 0.2,8.2 ± 0.5,17.7 ± 0.8,167.2 ± 3.6
+Bus lane + queue jump,8,4.61 ± 0.13,5.27 ± 0.05,20.0 ± 1.8,142.5 ± 1.4,4.5 ± 0.2,8.2 ± 0.5,21.9 ± 0.7,167.0 ± 2.4
+Bus lane + RL,8,5.65 ± 0.29,6.25 ± 0.24,15.3 ± 3.1,152.4 ± 3.6,4.5 ± 0.3,12.6 ± 1.5,17.7 ± 1.4,172.3 ± 5.5
